@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>FairGuard AI - Data Drift Audit</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 20px; background: #f9fafb; color: #111827; }
+        .card { background: white; border-radius: 8px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; }
+        th { padding: 10px; background: #f3f4f6; border-bottom: 2px solid #e5e7eb; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>FairGuard AI — Data Drift Audit Report</h2>
+        <p><strong>Overall Status:</strong> Significant Drift | 
+           <strong>Share of Drifted Features:</strong> 7.7% | 
+           <strong>Max PSI:</strong> 0.2749</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Type</th>
+                    <th>PSI (Population Stability)</th>
+                    <th>p-value (KS / Chi2)</th>
+                    <th>Drift Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">checking_status</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0163 (Stable)</td>
+            <td style="padding: 10px;">0.4736</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">duration</td>
+            <td style="padding: 10px;">numeric</td>
+            <td style="padding: 10px;">0.0689 (Stable)</td>
+            <td style="padding: 10px;">0.8076</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">credit_history</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0542 (Stable)</td>
+            <td style="padding: 10px;">0.0615</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">purpose</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0081 (Stable)</td>
+            <td style="padding: 10px;">0.9724</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">credit_amount</td>
+            <td style="padding: 10px;">numeric</td>
+            <td style="padding: 10px;">0.0681 (Stable)</td>
+            <td style="padding: 10px;">0.1787</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">savings</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0353 (Stable)</td>
+            <td style="padding: 10px;">0.2605</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">employment</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0066 (Stable)</td>
+            <td style="padding: 10px;">0.8976</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">installment_rate</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0205 (Stable)</td>
+            <td style="padding: 10px;">0.3722</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">personal_status_sex</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0135 (Stable)</td>
+            <td style="padding: 10px;">0.5530</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">age</td>
+            <td style="padding: 10px;">numeric</td>
+            <td style="padding: 10px;">0.2749 (Significant)</td>
+            <td style="padding: 10px;">0.0721</td>
+            <td style="padding: 10px;"><span style="background: #ef444420; color: #ef4444; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">DRIFT DETECTED</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">housing</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0146 (Stable)</td>
+            <td style="padding: 10px;">0.3075</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">existing_credits</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0301 (Stable)</td>
+            <td style="padding: 10px;">0.2466</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+        <tr style="border-bottom: 1px solid #e5e7eb;">
+            <td style="padding: 10px; font-weight: 500;">job</td>
+            <td style="padding: 10px;">categorical</td>
+            <td style="padding: 10px;">0.0051 (Stable)</td>
+            <td style="padding: 10px;">0.8379</td>
+            <td style="padding: 10px;"><span style="background: #22c55e20; color: #22c55e; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 12px;">STABLE</span></td>
+        </tr>
+        
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
